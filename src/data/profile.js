@@ -20,7 +20,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/prashant-mane-0b125b31b/',
 
   resumeUrl:
-    'https://drive.google.com/file/d/1Y1JnZRL2Tdb2gEvadzSZHFxtmN5ITfmw/view?usp=sharing',
+    'https://drive.google.com/file/d/1i06In_P2zpFhAsuurnH2H5lG8mivbI9s/view?usp=sharing',
 
   summary:
     "B.Tech graduate with hands-on project experience in Java Full Stack Development using Java 17, Spring Boot, React.js, JavaScript, and SQL. Experienced in building REST-based applications involving backend development, database integration, authentication, input validation, and exception handling. Familiar with Hibernate, Spring Data JPA, layered architecture, and API testing. Also experienced in integrating Generative AI APIs into practical web applications.",
